@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #eef2f7;
+}
+
+.resume {
+    max-width: 900px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 30% 70%;
+    background: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDE */
+.left {
+    background: #2c3e50;
+    color: white;
+    padding: 25px;
+}
+
+.left h2 {
+    margin-bottom: 5px;
+}
+
+.left p {
+    font-size: 14px;
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.section h3 {
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* RIGHT SIDE */
+.right {
+    padding: 25px;
+}
+
+.right h1 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.title {
+    color: #7f8c8d;
+    margin-bottom: 20px;
+}
+
+.right .section h3 {
+    color: #2c3e50;
+    border-bottom: 2px solid #2c3e50;
+}
+
+.project {
+    margin-bottom: 15px;
+}
+
+.project h4 {
+    margin: 5px 0;
+    color: #34495e;
+}
+
+.project p {
+    font-size: 14px;
+}
+
+.contact {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.skill-bar {
+    background: #34495e;
+    height: 6px;
+    border-radius: 5px;
+    margin: 5px 0 10px;
+}
+
+.skill-level {
+    height: 6px;
+    background: #3498db;
+    border-radius: 5px;
+}
